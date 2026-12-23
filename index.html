@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>English Adventure - Ôn tập cuối kỳ I lớp 1</title>
+<style>
+:root{--ink:#24304a;--muted:#68738a;--blue:#5268e8;--pink:#ff7e9d;--yellow:#ffd66b;--mint:#69d6b4;--bg:#f4f7ff;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:"Trebuchet MS",Arial,sans-serif;background:linear-gradient(135deg,#eef3ff,#fff4f7);color:var(--ink);min-height:100vh}
+header{padding:22px 5vw 12px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:900;font-size:20px;color:var(--blue)}.pill{background:#fff;border:1px solid #e5e9f7;border-radius:30px;padding:9px 14px;font-size:13px;color:var(--muted)}
+main{max-width:980px;margin:12px auto 40px;padding:0 18px}.hero,.panel{background:var(--card);border-radius:28px;box-shadow:0 14px 40px #5366a51a;border:1px solid #edf0fb}
+.hero{padding:34px;text-align:center;overflow:hidden;position:relative}.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;opacity:.5}.hero:before{width:150px;height:150px;background:#dce5ff;left:-65px;top:-65px}.hero:after{width:110px;height:110px;background:#ffe1e9;right:-35px;bottom:-45px}
+h1{font-size:clamp(27px,5vw,42px);margin:8px 0;color:#3547b9}.sub{color:var(--muted);line-height:1.6;max-width:650px;margin:0 auto 22px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:13px;margin-top:24px;text-align:left}.mode{border:2px solid #edf0fb;background:#fff;border-radius:20px;padding:17px;cursor:pointer;transition:.18s}.mode:hover{transform:translateY(-3px);border-color:#aab6ff;background:#f9faff}.emoji{font-size:28px}.mode b{display:block;margin:8px 0 4px}.mode small{color:var(--muted);line-height:1.4}
+button{border:0;border-radius:14px;padding:12px 20px;font-weight:800;cursor:pointer;font-size:15px;background:var(--blue);color:white;box-shadow:0 5px 12px #5268e833}button:hover{filter:brightness(1.06);transform:translateY(-1px)}button.secondary{background:#eef1ff;color:#4354c6;box-shadow:none}button.pink{background:var(--pink)}button:disabled{opacity:.45;cursor:not-allowed;transform:none}
+.panel{padding:24px;margin-top:18px}.topline{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.progress{height:10px;background:#edf0fb;border-radius:20px;overflow:hidden;margin:18px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--mint),var(--blue));transition:.25s}
+.question{font-size:clamp(21px,3.2vw,29px);font-weight:900;text-align:center;margin:25px 0 8px}.hint{text-align:center;color:var(--muted);margin:0 0 22px}.vi-hint{font-size:clamp(19px,2.6vw,23px);font-weight:800;color:#35415d;line-height:1.45;margin:8px 0 22px}.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}.choice{background:#f7f8ff;border:2px solid #e8ebfb;color:var(--ink);box-shadow:none;min-height:62px;font-size:18px}.choice.correct{background:#e6fbf3;border-color:#59cda8;color:#147b5a}.choice.wrong{background:#fff0f2;border-color:#ff91a8;color:#a83b55}
+.answerrow{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.answerrow input{border:2px solid #dfe4f6;border-radius:14px;padding:14px;font-size:19px;width:min(360px,100%);text-align:center;outline:none}.answerrow input:focus{border-color:var(--blue)}
+.feedback{text-align:center;font-weight:800;min-height:28px;margin:18px 0 4px}.good{color:#15966d}.bad{color:#d44b69}.actions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:16px}
+.wordbank{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:18px 0}.word{background:#fff4d8;color:#76551a;border:1px solid #ffe3a0;box-shadow:none}.slots{min-height:58px;border:2px dashed #cbd3f2;border-radius:16px;padding:9px;display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;color:#929bb5}
+.matchgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:650px;margin:auto}.matchgrid button{background:#f6f7ff;color:var(--ink);box-shadow:none;border:2px solid #e4e8fa}.matchgrid button.selected{border-color:var(--blue);background:#edf0ff}.matchgrid button.matched{background:#e6fbf3;border-color:#69d6b4}
+.result{text-align:center;padding:15px}.score{font-size:56px;font-weight:900;color:var(--blue)}.hide{display:none}.tiny{font-size:12px;color:var(--muted)}footer{text-align:center;color:#929bb5;padding:20px;font-size:12px}
+@media(max-width:560px){.hero{padding:25px 17px}.panel{padding:17px}.matchgrid{gap:7px}.matchgrid button{padding:10px 5px;font-size:13px}}
+</style>
+</head>
+<body>
+<header><div class="logo">🌈 ENGLISH ADVENTURE</div><div class="pill">Ôn tập cuối học kỳ I · Tiếng Anh lớp 1</div></header>
+<main>
+<section class="hero" id="home">
+<div style="font-size:48px">🦄 ✨ 🎈</div>
+<h1>Let’s play English!</h1>
+<p class="sub">Cùng ôn từ vựng và mẫu câu trong Units 5–8 và English for Science. Chọn một trò chơi bên dưới để bắt đầu nhé!</p>
+<div class="modes">
+<div class="mode" onclick="start('quiz')"><div class="emoji">🎯</div><b>Chọn đáp án đúng</b><small>Nhìn câu hỏi và chọn từ phù hợp.</small></div>
+<div class="mode" onclick="start('missing')"><div class="emoji">🔤</div><b>Điền chữ cái còn thiếu</b><small>Hoàn thành từ tiếng Anh.</small></div>
+<div class="mode" onclick="start('fill')"><div class="emoji">✏️</div><b>Điền từ vào câu</b><small>Chọn từ để hoàn thành câu.</small></div>
+<div class="mode" onclick="start('reorder')"><div class="emoji">🧩</div><b>Sắp xếp câu</b><small>Ghép các từ thành câu đúng.</small></div>
+<div class="mode" onclick="start('match')"><div class="emoji">🔗</div><b>Nối từ với nghĩa</b><small>Nối từ tiếng Anh với tiếng Việt.</small></div>
+</div>
+
+</section>
+<section class="panel hide" id="game">
+<div class="topline"><button class="secondary" onclick="goHome()">← Trang chủ</button><div class="pill" id="modeName"></div><div class="pill">⭐ Điểm: <b id="score">0</b></div></div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<div class="topline tiny"><span id="count">Câu 1/10</span><span id="streak">Cố lên nào! 💪</span></div>
+<div id="stage"></div>
+<div class="feedback" id="feedback"></div>
+<div class="actions"><button id="checkBtn" onclick="checkAnswer()">Kiểm tra</button><button id="nextBtn" class="pink hide" onclick="nextQuestion()">Câu tiếp theo →</button></div>
+</section>
+<section class="panel hide" id="result"><div class="result"><div style="font-size:48px">🏆</div><h1>Hoàn thành rồi!</h1><div class="score" id="finalScore">0/10</div><p id="resultText"></p><div class="actions"><button onclick="goHome()">Chọn trò chơi khác</button><button class="secondary" onclick="restart()">Chơi lại</button></div></div></section>
+</main>
+
+<script>
+const vocab=[
+['chicken','gà'],['chips','khoai tây chiên'],['fish','cá'],['milk','sữa'],['ink','mực'],['igloo','nhà băng'],['insect','côn trùng'],
+['bell','chuông'],['pen','bút mực'],['pencil','bút chì'],['red','màu đỏ'],['egg','trứng'],['elephant','voi'],
+['garden','khu vườn'],['gate','cổng'],['girl','bé gái'],['goat','dê'],['gift','món quà'],['gorilla','khỉ đột'],
+['hair','tóc'],['hand','bàn tay'],['head','đầu'],['horse','ngựa'],['house','ngôi nhà'],['helicopter','trực thăng'],['hot dog','xúc xích kẹp bánh mì'],
+['eye','mắt'],['nose','mũi'],['ear','tai'],['tongue','lưỡi'],['sunny','nắng'],['rainy','mưa'],['cloudy','nhiều mây'],['windy','có gió'],['snowy','có tuyết'],['hat','mũ'],['sunglasses','kính râm'],['raincoat','áo mưa'],['umbrella','ô'],['day','ban ngày'],['night','ban đêm'],['Sun','Mặt Trời'],['clouds','những đám mây'],['Moon','Mặt Trăng'],['stars','những ngôi sao']
+];
+const sentences=[
+['I like milk.','Tôi thích sữa.'],['It’s a red pen.','Đó là một chiếc bút mực màu đỏ.'],['I have a pen.','Tôi có một chiếc bút.'],['This is my pen.','Đây là bút của tôi.'],['There’s a garden.','Có một khu vườn.'],['This is my garden.','Đây là khu vườn của tôi.'],['Touch your hair.','Chạm vào tóc của bạn.'],['This is my hair.','Đây là tóc của tôi.'],['I can touch my hair.','Tôi có thể chạm vào tóc.'],['This is my eye.','Đây là mắt của tôi.'],['I smell with my nose.','Tôi ngửi bằng mũi.'],['I do exercise every day.','Tôi tập thể dục mỗi ngày.'],['How’s the weather?','Thời tiết thế nào?'],['It’s sunny.','Trời nắng.'],['It’s day. I can see the Sun.','Ban ngày. Tôi có thể nhìn thấy Mặt Trời.'],['I hear with my ears.','Tôi nghe bằng tai.'],['I taste with my tongue.','Tôi nếm bằng lưỡi.'],['I see with my eyes.','Tôi nhìn bằng mắt.'],['I eat well every day.','Tôi ăn uống tốt mỗi ngày.'],['I sleep well.','Tôi ngủ ngon.'],['I take a shower every day.','Tôi tắm mỗi ngày.'],['There’s a goat in the garden.','Có một con dê trong vườn.'],['I need an umbrella.','Tôi cần một chiếc ô.'],['Touch your hair.','Chạm vào tóc của bạn.']
+];
+let mode='',items=[],idx=0,score=0,locked=false,lastMode='quiz',selected=[],matched=0,matchPairs=[];
+const $=id=>document.getElementById(id);
+function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
+function goHome(){$('home').classList.remove('hide');$('game').classList.add('hide');$('result').classList.add('hide')}
+function start(m){mode=m;lastMode=m;idx=0;score=0;locked=false;selected=[];matched=0;$('home').classList.add('hide');$('result').classList.add('hide');$('game').classList.remove('hide');$('modeName').textContent=({quiz:'🎯 Chọn đáp án đúng',missing:'🔤 Điền chữ cái',fill:'✏️ Điền từ vào câu',reorder:'🧩 Sắp xếp câu',match:'🔗 Nối từ với nghĩa'})[m];$('score').textContent=0;makeItems();render()}
+function makeItems(){
+ if(mode==='quiz')items=shuffle(vocab).slice(0,10);
+ if(mode==='missing')items=shuffle(vocab.filter(x=>x[0].length>=3 && !x[0].includes(' '))).slice(0,10);
+ if(mode==='fill')items=shuffle(sentences).slice(0,10);
+ if(mode==='reorder')items=shuffle(sentences.filter(x=>x[0].split(' ').length>=4)).slice(0,10);
+ if(mode==='match'){matchPairs=shuffle(vocab).slice(0,5);items=[matchPairs];}
+}
+function render(){
+ locked=false;selected=[];$('feedback').textContent='';$('feedback').className='feedback';$('checkBtn').classList.remove('hide');$('nextBtn').classList.add('hide');
+ $('count').textContent=mode==='match'?`Lượt nối ${matched}/5`:`Câu ${idx+1}/10`;
+ $('bar').style.width=(mode==='match'?matched/5:(idx/10))*100+'%';
+ const s=$('stage');s.innerHTML='';
+ if(mode==='quiz'){let x=items[idx],opts=shuffle([x[0],...shuffle(vocab.filter(v=>v[0]!==x[0])).slice(0,2).map(v=>v[0])]);s.innerHTML=`<div class="question">${x[1]} tiếng Anh là gì?</div><p class="hint">Chọn đáp án đúng nhé!</p><div class="choices">${opts.map(o=>`<button class="choice" data-val="${o}">${o}</button>`).join('')}</div>`;s.querySelectorAll('.choice').forEach(b=>b.onclick=()=>choose(b,b.dataset.val===x[0]));}
+ if(mode==='missing'){let x=items[idx],word=x[0],pos=Math.max(1,Math.floor(word.length/2)),masked=word.slice(0,pos)+'_'+word.slice(pos+1);s.innerHTML=`<div class="question">🔎 ${x[1]}</div><p class="hint">Điền chữ cái còn thiếu để hoàn thành từ.</p><div class="question" style="letter-spacing:8px">${masked}</div><div class="answerrow"><input id="answer" maxlength="1" placeholder="Chữ cái?" autocomplete="off"></div>`;}
+ if(mode==='fill'){let x=items[idx],words=x[0].replace(/[.!?]/g,'').split(' '),blank=Math.max(1,Math.floor(words.length/2)),answer=words[blank];let shown=words.map((w,i)=>i===blank?'_____':w).join(' ')+(x[0].match(/[.!?]$/)||[''])[0];s.innerHTML=`<div class="question">📝 Hoàn thành câu</div><p class="hint vi-hint">${x[1]}</p><div class="question">${shown}</div><div class="answerrow"><input id="answer" placeholder="Nhập từ còn thiếu..." autocomplete="off"></div>`;s.dataset.answer=answer;}
+ if(mode==='reorder'){let x=items[idx],tokens=x[0].replace(/[.!?]/g,'').split(' '),mix=shuffle(tokens);s.innerHTML=`<div class="question">🧩 Sắp xếp thành câu đúng</div><p class="hint vi-hint">${x[1]}</p><div class="slots" id="slots">Chạm vào các từ bên dưới theo đúng thứ tự</div><div class="wordbank">${mix.map((w,i)=>`<button class="word" data-i="${i}">${w}</button>`).join('')}</div>`;s.dataset.answer=x[0].replace(/[.!?]/g,'');s.querySelectorAll('.word').forEach(b=>b.onclick=()=>{if(b.disabled||locked)return;selected.push(b.textContent);b.disabled=true;$('slots').textContent=selected.join(' ');});}
+ if(mode==='match'){s.innerHTML=`<div class="question">🔗 Nối từ tiếng Anh với nghĩa tiếng Việt</div><p class="hint">Chọn một từ tiếng Anh, sau đó chọn nghĩa tương ứng.</p><div class="matchgrid"><div id="left"></div><div id="right"></div></div>`;let left=matchPairs,right=shuffle(matchPairs);$('left').innerHTML=left.map((p,i)=>`<button data-i="${i}">${p[0]}</button>`).join('<br><br>');$('right').innerHTML=right.map(p=>`<button data-word="${p[0]}">${p[1]}</button>`).join('<br><br>');$('left').querySelectorAll('button').forEach(b=>b.onclick=()=>{selected=[Number(b.dataset.i)];$('left').querySelectorAll('button').forEach(z=>z.classList.remove('selected'));b.classList.add('selected')});$('right').querySelectorAll('button').forEach(b=>b.onclick=()=>matchPick(b));$('checkBtn').classList.add('hide');}
+}
+function choose(btn,ok){if(locked)return;locked=true;btn.classList.add(ok?'correct':'wrong');if(ok){score++;$('score').textContent=score;message('Chính xác! Giỏi lắm! 🎉',true)}else message('Chưa đúng rồi. Đáp án: '+items[idx][0],false);finishStep()}
+function message(t,ok){$('feedback').textContent=t;$('feedback').className='feedback '+(ok?'good':'bad')}
+function checkAnswer(){if(locked)return;let ok=false;if(mode==='missing'){let x=items[idx],word=x[0],pos=Math.max(1,Math.floor(word.length/2));ok=$('answer').value.trim().toLowerCase()===word[pos];if(!ok)message('Đáp án đúng là: '+word,false)}
+ if(mode==='fill'){let ans=$('answer').value.trim().toLowerCase();ok=ans=== $('stage').dataset.answer.toLowerCase();if(!ok)message('Từ cần điền là: '+$('stage').dataset.answer,false)}
+ if(mode==='reorder'){let ans=selected.join(' ').toLowerCase();ok=ans===$('stage').dataset.answer.toLowerCase();if(!ok)message('Câu đúng: '+items[idx][0],false)}
+ if(ok){score++;$('score').textContent=score;message('Tuyệt vời! Đúng rồi! ⭐',true)}else if(!$('feedback').textContent)message('Thử lại lần sau nhé! 💗',false);locked=true;finishStep()}
+function finishStep(){$('checkBtn').classList.add('hide');$('nextBtn').classList.remove('hide')}
+function nextQuestion(){if(mode==='match'){if(matched>=5){showResult();return}render();return}idx++;if(idx>=10)showResult();else render()}
+function matchPick(btn){if(selected.length===0){message('Chọn từ tiếng Anh trước nhé!',false);return}let i=selected[0],pair=matchPairs[i];if(btn.dataset.word===pair[0]){let left=$('left').querySelectorAll('button')[i];left.classList.remove('selected');left.classList.add('matched');left.disabled=true;btn.classList.add('matched');btn.disabled=true;matched++;score+=2;$('score').textContent=score;$('count').textContent=`Đã nối ${matched}/5`;$('bar').style.width=matched*20+'%';message('Nối đúng rồi! +2 điểm 🌟',true);selected=[];if(matched===5){$('checkBtn').classList.add('hide');$('nextBtn').classList.remove('hide');$('nextBtn').textContent='Xem kết quả →'}}else{message('Chưa khớp, thử lại nhé!',false);selected=[];$('left').querySelectorAll('button').forEach(z=>z.classList.remove('selected'))}}
+function showResult(){$('game').classList.add('hide');$('result').classList.remove('hide');let max=mode==='match'?10:10;$('finalScore').textContent=score+'/'+max;$('resultText').textContent=score>=8?'Xuất sắc! Con đã làm rất tốt. 🥳':score>=5?'Khá lắm! Luyện tập thêm một chút nhé! 💪':'Đừng nản nhé, mình cùng ôn lại và thử lần nữa! 💖'}
+function restart(){start(lastMode)}
+</script>
+</body></html>
